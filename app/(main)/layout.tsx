@@ -3,6 +3,7 @@ import { Geist, Lora, JetBrains_Mono } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { HeroHeader } from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
+import { DevosifyPromo } from "@/components/layout/devosify-promo";
 
 import { GoogleAnalytics } from "@next/third-parties/google";
 
@@ -85,6 +86,7 @@ export default function MainLayout({
           <HeroHeader />
           {children}
           <Footer />
+          <DevosifyPromo />
 
           <GoogleAnalytics gaId="G-TKTY9S1N38" />
         </ThemeProvider>
